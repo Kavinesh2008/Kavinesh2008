@@ -1,5 +1,8 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ===================================================== -->
+<!--                    KAVINESH M                         -->
+<!--                 GITHUB PROFILE                        -->
+<!-- ===================================================== -->
 
 <h1 align="center">Hi 👋, I'm Kavinesh M</h1>
 
@@ -8,42 +11,49 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;AI%2FML+Enthusiast;Full-Stack+Development+Learner;Problem+Solver;Building+Ideas+Into+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Software+Engineer;AI%2FML+Enthusiast;Full-Stack+Development+Learner;Problem+Solver;Building+Ideas+Into+Solutions" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kavinesh2008&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
-</p>
-
-<p align="center">
+  <a href="https://my-portfolio-dun-iota-45.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://github.com/Kavinesh2008">
-    <img src="https://img.shields.io/badge/GitHub-Kavinesh2008-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/kavinesh-m-593ab7380/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:kavineshm2008@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Kavinesh2008&label=Profile%20Views&color=8B5CF6&style=flat" alt="Profile views" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-🎓 B.E. Computer Science and Engineering  
-🏫 Sri Eshwar College of Engineering  
-📈 CGPA: **9.33**
+🎓 **B.E. Computer Science and Engineering**
 
-I am passionate about building practical software solutions, exploring emerging technologies, and solving challenging programming problems.
+🏫 Sri Eshwar College of Engineering
 
-- 💻 350+ problems solved on LeetCode
-- 🧩 1750+ problems solved on SkillRack
-- 🏅 350+ problems solved on CodeChef
-- 🤖 Interested in AI/ML and intelligent applications
-- 🌐 Exploring Full-Stack Development and React
-- ☕ Strengthening Java and Data Structures
-- 🎯 Aspiring Software Engineer
+📈 **CGPA: 9.33**
+
+I am a Computer Science student passionate about software development, problem-solving, and Artificial Intelligence. I enjoy turning ideas into practical applications and continuously improving my technical skills.
+
+- 💻 Solved **350+ problems** on LeetCode.
+- 🧩 Solved **1750+ problems** on SkillRack.
+- 🏅 Solved **350+ problems** on CodeChef.
+- 🤖 Interested in AI/ML and intelligent applications.
+- 🌐 Exploring Full-Stack Development and React.
+- ☕ Strengthening Java and Data Structures.
+- 🎯 Aspiring to become a strong Software Engineer.
+
+🌐 **Portfolio:** [Explore My Portfolio](https://my-portfolio-dun-iota-45.vercel.app/)
 
 ---
 
@@ -52,48 +62,53 @@ I am passionate about building practical software solutions, exploring emerging 
 ### 👨‍💻 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python" alt="C, C++, Java and Python" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python" alt="C C++ Java Python" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 </p>
 
 ### 🌐 Web Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react" alt="HTML, CSS, JavaScript and React" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react" alt="HTML CSS JavaScript React" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/React-Exploring-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React - Exploring" />
+  <img src="https://img.shields.io/badge/React-Exploring-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Full_Stack-Development-8B5CF6?style=flat-square" />
 </p>
 
 ### 🗄️ Databases
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL and MongoDB" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL MongoDB" />
 </p>
 
-### 🛠️ Tools & Technologies
+### 🤖 AI / ML & Data Analytics
+
+<p>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-8B5CF6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Machine_Learning-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Power_BI-F1C912?style=flat-square&logo=powerbi&logoColor=black" />
+</p>
+
+### 🛠️ Developer Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and VS Code" />
-  <img src="https://img.shields.io/badge/Power%20BI-F1C912?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git GitHub VS Code" />
 </p>
 
 ### 🧠 Core Concepts
 
-<p>
-  <img src="https://img.shields.io/badge/Data_Structures-2563EB?style=flat-square" alt="Data Structures" />
-  <img src="https://img.shields.io/badge/Algorithms-7C3AED?style=flat-square" alt="Algorithms" />
-  <img src="https://img.shields.io/badge/OOP-0891B2?style=flat-square" alt="OOP" />
-  <img src="https://img.shields.io/badge/DBMS-059669?style=flat-square" alt="DBMS" />
-  <img src="https://img.shields.io/badge/Problem_Solving-EA580C?style=flat-square" alt="Problem Solving" />
-</p>
+`Data Structures` `Algorithms` `OOP` `DBMS` `SQL` `Problem Solving`
 
 ---
 
@@ -118,6 +133,7 @@ An intelligent platform that helps educational institutions manage, analyze, and
 <strong>Tech:</strong> Python, Flask, HTML, CSS, JavaScript
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>🛡️ ClauseGuard</h3>
@@ -148,12 +164,13 @@ A Python application for managing medicine inventory.
 
 - Add, update and delete medicines
 - Search inventory
-- Track stock
+- Track medicine stock
 - Monitor expiry dates
 
 <strong>Tech:</strong> Python
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>📦 HyperDemand-AI</h3>
@@ -179,22 +196,23 @@ An AI-oriented prototype for predicting product demand in small retail shops.
 
 <strong>AI-Powered Student Learning Assistant</strong>
 
-A study assistance platform concept to help students organize and improve their learning.
+A study assistance platform concept designed to help students plan, monitor, and improve their learning.
 
 <strong>Tech:</strong> Python, AI/ML, Web Technologies
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>📊 Data Analytics Portfolio</h3>
 
 <strong>Data Analysis & Visualization</strong>
 
-A collection of projects focused on extracting insights from real-world datasets.
+A collection of data analysis projects using real-world datasets.
 
 - Data cleaning
 - Exploratory Data Analysis
-- Visualization
+- Data visualization
 - Statistical insights
 - Power BI dashboards
 
@@ -222,22 +240,11 @@ A collection of projects focused on extracting insights from real-world datasets
 
 ### Topics I Practice
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Arrays-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Strings-7C3AED?style=flat-square" />
-  <img src="https://img.shields.io/badge/Searching-0891B2?style=flat-square" />
-  <img src="https://img.shields.io/badge/Sorting-059669?style=flat-square" />
-  <img src="https://img.shields.io/badge/Hashing-EA580C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Linked_Lists-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Stacks-7C3AED?style=flat-square" />
-  <img src="https://img.shields.io/badge/Queues-0891B2?style=flat-square" />
-  <img src="https://img.shields.io/badge/Trees-059669?style=flat-square" />
-  <img src="https://img.shields.io/badge/Graphs-EA580C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Dynamic_Programming-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/SQL-7C3AED?style=flat-square" />
-  <img src="https://img.shields.io/badge/DBMS-0891B2?style=flat-square" />
-  <img src="https://img.shields.io/badge/OOP-059669?style=flat-square" />
-</p>
+`Arrays` `Strings` `Searching` `Sorting` `Hashing`
+
+`Linked Lists` `Stacks` `Queues` `Trees` `Graphs`
+
+`Dynamic Programming` `SQL` `DBMS` `OOP`
 
 ---
 
@@ -252,10 +259,10 @@ A collection of projects focused on extracting insights from real-world datasets
   <img width="70%" src="https://streak-stats.demolab.com/?user=Kavinesh2008&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-### 📈 Contribution Graph
+### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kavinesh2008&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kavinesh2008&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
 </p>
 
 ---
@@ -304,6 +311,9 @@ A collection of projects focused on extracting insights from real-world datasets
 ## 🤝 Connect With Me
 
 <p align="center">
+  <a href="https://my-portfolio-dun-iota-45.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://github.com/Kavinesh2008">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
